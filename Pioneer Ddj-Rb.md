@@ -15,9 +15,9 @@ You can download the latest drivers and firmware from
 
 ### Linux
 
-The sound card is proprietary and there are **no drivers available for
-Linux**. The HID, however, can be used after adding the following udev
-rule (eg. to /etc/udev/rules.d/mixxx.usb.rules )
+The sound card is supported under Linux since kernel version 5.9. The HID
+can be used after adding the following udev rule (eg. to
+/etc/udev/rules.d/mixxx.usb.rules )
 
 `SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTRS{idVendor}=="2b73",
 GROUP="users", MODE="0660"`
